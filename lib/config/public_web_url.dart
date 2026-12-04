@@ -6,5 +6,5 @@ String publicWebBaseUrl() {
   if (u != null && u.isNotEmpty) {
     return u.replaceAll(RegExp(r'/+$'), '');
   }
-  return 'https://strakataturistika.vercel.app';
+  return 'https://strakataturistika.cz';
 }

@@ -39,7 +39,7 @@ Jak to funguje
 Stačí ujít 3 km, zaznamenat výlet a těšit se z bodů do žebříčku. Soutěžte s komunitou milovníků turistiky a pejskařů – nebo jen choďte pro radost.
 
 Soukromí
-Poloha na pozadí slouží výhradně k záznamu trasy a měření vzdálenosti. Data nepoužíváme k reklamě ani remarketingu. Podrobnosti: https://strakataturistika.vercel.app/privacy
+Poloha na pozadí slouží výhradně k záznamu trasy a měření vzdálenosti. Data nepoužíváme k reklamě ani remarketingu. Podrobnosti: https://strakataturistika.cz/privacy
 
 Kontakt: jarolimfilip07@gmail.com
 ```

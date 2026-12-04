@@ -125,6 +125,13 @@ VisitData buildPendingVisit({
       ? (summary.duration.inSeconds / 60).ceil()
       : existingVisit?.durationMinutes;
 
+  // Stejná oficiální vzdálenost všude — webová mapa bere distanceKm / route.totalDistance,
+  // ne přepočet Haversine z downsample polyline.
+  if (distanceKmTop != null) {
+    extraForVisit['distanceKm'] = distanceKmTop;
+    extraForVisit['distance'] = distanceKmTop.toStringAsFixed(2);
+  }
+
   String? routeLinkStr;
   if (summary != null && summary.trackPoints.length >= 2) {
     final forLink = downsampleTrackPoints(summary.trackPoints);

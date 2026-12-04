@@ -65,7 +65,7 @@ class _GpxUploadWidgetState extends State<GpxUploadWidget> {
           if (summary != null && summary.trackPoints.isNotEmpty) ...[
             const SizedBox(height: 10),
             Text(
-              'Načteno ${summary.trackPoints.length} bodů · ${(summary.totalDistance / 1000).toStringAsFixed(2)} km',
+              'Načteno ${(summary.totalDistance / 1000).toStringAsFixed(2)} km',
               textAlign: TextAlign.center,
               style: GoogleFonts.libreFranklin(
                 color: AppColors.textSecondary,
@@ -218,7 +218,7 @@ class _GpxUploadWidgetState extends State<GpxUploadWidget> {
       setState(() => _selectedFileName = selected.name);
       messenger.showSnackBar(
         SnackBar(
-          content: Text('Trasa „${selected.name}“ byla úspěšně načtena (${summary.trackPoints.length} bodů, ${(summary.totalDistance / 1000).toStringAsFixed(2)} km).'),
+          content: Text('Trasa „${selected.name}“ byla úspěšně načtena (${(summary.totalDistance / 1000).toStringAsFixed(2)} km).'),
           backgroundColor: const Color(0xFF15803D),
           behavior: SnackBarBehavior.floating,
         ),

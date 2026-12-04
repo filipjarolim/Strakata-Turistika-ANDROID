@@ -108,8 +108,6 @@ class RouteSummaryWidget extends StatelessWidget {
             _stat(Icons.speed, 'Průměr / max', '${(summary.averageSpeed * 3.6).toStringAsFixed(1)} / ${(summary.maxSpeed * 3.6).toStringAsFixed(1)} km/h'),
             _stat(Icons.terrain_outlined, 'Převýšení + / −',
                 '+${summary.totalElevationGain.toStringAsFixed(0)} m / −${summary.totalElevationLoss.toStringAsFixed(0)} m'),
-            if (summary.trackPoints.isNotEmpty)
-              _stat(Icons.polyline, 'Bodů stopy', '${summary.trackPoints.length}'),
           ] else ...[
             const Divider(height: 28),
             Text(
